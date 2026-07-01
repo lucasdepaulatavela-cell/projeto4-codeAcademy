@@ -15,6 +15,7 @@ body {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    margin: 3em 0 1em 0; 
 }
 
 #button-container {
@@ -45,5 +46,35 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    margin: 0, 0, 4em, 5em ;
+    margin: 1em 0 4em 0;
+}
+
+#song-name {
+    font-size: 1.4em;
+    font-weight: bolder;   
+}
+
+.light-color {
+    color: #88999c;
+}
+
+#progress-bar {
+    background-color: #38585D;
+    height: 3px;
+    width: 100%;
+    border-radius: 21px;
+    margin: 0 0 2em 0;
+}
+
+#current-progress {
+    background-color: white;
+    height: inherit;
+    width: 5%;
+    border-radius: 21px;
+}
+
+button {
+    background-color: inherit;
+    color: inherit;
+    border: none;
 }

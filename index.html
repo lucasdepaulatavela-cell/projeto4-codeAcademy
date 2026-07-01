@@ -14,24 +14,29 @@
     <div class="music-container">
         <h4 id="playlist-title">Spotify</h4>
         <img id="cover" src="/images/as_you_were.webp" alt="Capa do album">
-        
+        <audio id="audio" src="songs/as_you_were.mp3"></audio>
         <div id="bellow-cover">
             <div id="song-info">
-                <div>Nome da música</div>
-                <div>Nome da banda</div>
+                <div id="song-name">Nome da música</div>
+                <div id="band-name" class="light-color">Nome da banda</div>
             </div>
-            <div class="button"><i class="bi bi-heart"></i></div>
+            <button class="button light-color"><i class="bi bi-heart"></i></button>
         </div>
         
-        <div>Barra de Progresso</div>
+        <div id="progress-bar">
+            <div id="current-progress">
+
+            </div>
+        </div>
 
         <div id="button-container">
-            <div class="button"><i class="bi bi-shuffle"></i></div>
-            <div class="button button-navigate"><i class="bi bi-skip-start-fill"></i></div>
-            <div class="button button-biggest"><i class="bi bi-play-circle-fill"></i></div>
-            <div class="button button-navigate"><i class="bi bi-skip-end-fill"></i></div>
-            <div class="button"><i class="bi bi-repeat"></i></div>
+            <button class="button"><i class="bi bi-shuffle"></i></button>
+            <button class="button button-navigate"><i class="bi bi-skip-start-fill"></i></button>
+            <button class="button button-biggest"><i class="bi bi-play-circle-fill"></i></button>
+            <button class="button button-navigate"><i class="bi bi-skip-end-fill"></i></button>
+            <button class="button"><i class="bi bi-repeat"></i></button>
         </div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
